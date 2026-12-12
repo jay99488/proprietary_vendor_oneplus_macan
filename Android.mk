@@ -15,7 +15,7 @@ $(call add-radio-file-sha1-checked,radio/cpucp_dtb.img,62e4e1534b687df2433051432
 $(call add-radio-file-sha1-checked,radio/dcp.img,98712ee93ab0466b91c685d2822af31bd9193f45)
 $(call add-radio-file-sha1-checked,radio/devcfg.img,e28dde78466874a96da8d84742e41281304192ba)
 $(call add-radio-file-sha1-checked,radio/dsp.img,abfc4edffb23964844b315c17ba10e73fb360266)
-$(call add-radio-file-sha1-checked,radio/engineering_cdt.img,011af2044aae7e16808aeb5f46e587855c0dfbd2)
+$(call add-radio-file-sha1-checked,radio/engineering_cdt.img,ebc080152cf9d88819019d2663ca8b26b627109d)
 $(call add-radio-file-sha1-checked,radio/featenabler.img,8d7e25c74203b3a6f1852f6fa665d7df0884f1d5)
 $(call add-radio-file-sha1-checked,radio/hyp.img,8cd63cf765890020d5b95a464717ae6fcc964534)
 $(call add-radio-file-sha1-checked,radio/hyp_ac_config.img,dc2f71d35b6d2d5ef5aa6c7cabdfe7905beb129f)
